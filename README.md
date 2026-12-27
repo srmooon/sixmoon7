@@ -1,6 +1,6 @@
-# sixmoon 6
+# sixmoon 7
 
-![sixmoon 6](shots/en/home.png)
+![sixmoon 7](shots/en/home.png)
 
 **[English](#english)** · **[Português (Brasil)](#português-brasil)** · **[Español](#español)**
 
@@ -8,23 +8,33 @@
 
 ## English
 
-**sixmoon 6** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the sixth generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
+**sixmoon 7** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the seventh generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
 
-- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon6/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
+- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon7/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
 - **Code:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requirements, "Can my PC run it?" and the live ranking)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
-### What is new in 6.1
+### What is new in 7.0
 
-- **NVIDIA, AMD and Intel, each with its own build:** the installer and the update bring all three, and the launcher opens your card's by itself (its tag beside the 6: NVIDIA green, AMD red, Intel blue), with buttons to switch. Saves, settings and achievements are shared.
+- **DLSS 5 (experimental):** NVIDIA's AI reworks the light and detail of the finished picture. Off by default; RTX cards, driver 616.56 or newer. NVIDIA supports it on RTX 50 only: on RTX 20 to 40 it runs with a file modified by the community. Tested on an RTX 5090 only.
+- **A sharper picture:** sharper ground, walls and clothes with DLSS, and a soft picture filter. Both can be turned off in F1.
+- **Three Benchmarks:** FPS, Beauty and DLSS 5, and any setting tested can be used.
+- **Verify the integrity of the files:** finds the file of your copy that is missing or damaged.
+- **Stream chat in the game:** Twitch, Kick and YouTube together.
+- **The launcher opens better:** an opening screen, less waiting, one window only, a button to hide it next to the clock and a volume button.
+- **It is sixmoon 7 now:** the shortcut is renamed by itself; saves, settings and the install folder stay. The shaders are prepared again once.
+
+### From 6.1
+
+- **NVIDIA, AMD and Intel, each with its own build:** the installer and the update bring all three, and the launcher opens your card's by itself (its tag beside the 7: NVIDIA green, AMD red, Intel blue), with buttons to switch. Saves, settings and achievements are shared.
   - **NVIDIA:** DLSS, frame generation up to 6x, Reflex.
   - **AMD:** Radeon RX 6000 or newer, FSR 4 / FSR 3.1 with 2x frame generation, and Radeon fixes.
   - **Intel:** Intel Arc, XeSS, XeSS frame generation up to 4x, XeLL.
   - If something goes wrong on your card, use **Send log** in the launcher.
 - **A tutorial in the launcher:** bubbles that show each part, with Next, Back and Skip.
 
-### What is new in 6.0
+### From 6.0
 
 - **Minigames while the shaders are prepared:** six games and a 71-question quiz in the preparation window; the game starts by itself at the end. A sixmoon idea: we know of no other port that has it.
 - **Fewer memory crashes:** the game's memory is used bit by bit, so it no longer closes with a small or disabled page file. The launcher warns under 16 GB of RAM.
@@ -63,9 +73,9 @@ Same save, RTX 5090 + Ryzen 9 9950X3D, NVIDIA only:
 
 ### How to install
 
-1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon6/releases/latest) and open it.
-2. It downloads the newest sixmoon and installs it, with a "sixmoon 6" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2, 3, 4 or 5? Its launcher updates itself; saves, shaders and settings stay.
-3. Open sixmoon 6, pick your copy of the game on **Home** and press **PLAY**.
+1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon7/releases/latest) and open it.
+2. It downloads the newest sixmoon and installs it, with a "sixmoon 7" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2 to 6? Its launcher updates itself; saves, shaders and settings stay.
+3. Open sixmoon 7, pick your copy of the game on **Home** and press **PLAY**.
 
 ### The launcher, page by page
 
@@ -142,23 +152,33 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ## Português (Brasil)
 
-O **sixmoon 6** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a sexta geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
+O **sixmoon 7** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a sétima geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
 
-- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon6/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
+- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon7/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Site:** https://sixmoon.org (requisitos, "Meu PC roda?" e o ranking ao vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): mande bugs, peça ajuda, acompanhe as novidades e fale direto com o srmoon.
 
-### O que tem de novo na 6.1
+### O que tem de novo na 7.0
 
-- **NVIDIA, AMD e Intel, cada uma com a sua versão:** o instalador e a atualização trazem as três, e o launcher abre sozinho a da sua placa (a etiqueta ao lado do 6: NVIDIA verde, AMD vermelha, Intel azul), com botões para trocar. Saves, configurações e conquistas são os mesmos.
+- **DLSS 5 (experimental):** a IA da NVIDIA refaz a luz e o detalhe da imagem pronta. Desligado por padrão; placas RTX, driver 616.56 ou mais novo. A NVIDIA só dá suporte na RTX 50: nas RTX 20 a 40 roda com um arquivo modificado pela comunidade. Testado só numa RTX 5090.
+- **Imagem mais nítida:** chão, paredes e roupas mais nítidos com DLSS, e um filtro de imagem suave. Os dois desligam no F1.
+- **Três Benchmarks:** FPS, Beleza e DLSS 5, e dá para usar qualquer configuração testada.
+- **Verificar integridade dos arquivos:** acha o arquivo da sua cópia que falta ou está estragado.
+- **Chat da live no jogo:** Twitch, Kick e YouTube juntos.
+- **O launcher abre melhor:** tela de abertura, menos espera, uma janela só, botão para esconder perto do relógio e botão de volume.
+- **Agora é sixmoon 7:** o atalho troca de nome sozinho; saves, configurações e a pasta de instalação ficam. Os shaders são preparados de novo uma vez.
+
+### Da 6.1
+
+- **NVIDIA, AMD e Intel, cada uma com a sua versão:** o instalador e a atualização trazem as três, e o launcher abre sozinho a da sua placa (a etiqueta ao lado do 7: NVIDIA verde, AMD vermelha, Intel azul), com botões para trocar. Saves, configurações e conquistas são os mesmos.
   - **NVIDIA:** DLSS, geração de quadros até 6x, Reflex.
   - **AMD:** Radeon RX 6000 ou mais nova, FSR 4 / FSR 3.1 com geração de quadros 2x, e consertos para Radeon.
   - **Intel:** Intel Arc, XeSS, geração de quadros do XeSS até 4x, XeLL.
   - Se algo der errado na sua placa, use **Enviar log** no launcher.
 - **Um tutorial no launcher:** balões que mostram cada parte, com Próximo, Voltar e Pular.
 
-### O que tem de novo na 6.0
+### Da 6.0
 
 - **Minijogos enquanto os shaders são preparados:** seis jogos e um quiz de 71 perguntas na janela da preparação; o jogo abre sozinho no fim. Ideia do sixmoon: não conhecemos outro port que tenha isso.
 - **Menos travas de memória:** a memória do jogo é usada aos poucos, e ele não fecha mais com o arquivo de paginação pequeno ou desligado. O launcher avisa com menos de 16 GB de RAM.
@@ -197,9 +217,9 @@ Mesmo save, RTX 5090 + Ryzen 9 9950X3D, só NVIDIA:
 
 ### Como instalar
 
-1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon6/releases/latest) e abra.
-2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 6" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2, 3, 4 ou 5? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
-3. Abra o sixmoon 6, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
+1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon7/releases/latest) e abra.
+2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 7" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2 a 6? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
+3. Abra o sixmoon 7, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
 
 ### O launcher, página por página
 
@@ -276,23 +296,33 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ## Español
 
-**sixmoon 6** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la sexta generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
+**sixmoon 7** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la séptima generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
 
-- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon6/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
+- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon7/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
 - **Código:** https://git.sixmoon.org/SrMoon/sixmoon
 - **Sitio:** https://sixmoon.org (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): reporta errores, pide ayuda, sigue las novedades y habla directo con srmoon.
 
-### Qué hay de nuevo en 6.1
+### Qué hay de nuevo en 7.0
 
-- **NVIDIA, AMD e Intel, cada una con su versión:** el instalador y la actualización traen las tres, y el launcher abre sola la de tu tarjeta (la etiqueta junto al 6: NVIDIA verde, AMD roja, Intel azul), con botones para cambiar. Partidas, ajustes y logros son los mismos.
+- **DLSS 5 (experimental):** la IA de NVIDIA rehace la luz y el detalle de la imagen terminada. Desactivado por defecto; tarjetas RTX, driver 616.56 o más nuevo. NVIDIA solo lo admite en RTX 50: en RTX 20 a 40 corre con un archivo modificado por la comunidad. Probado solo en una RTX 5090.
+- **Imagen más nítida:** suelo, paredes y ropa más nítidos con DLSS, y un filtro de imagen suave. Los dos se apagan en F1.
+- **Tres Benchmarks:** FPS, Belleza y DLSS 5, y se puede usar cualquier configuración probada.
+- **Verificar la integridad de los archivos:** encuentra el archivo de tu copia que falta o está dañado.
+- **Chat del directo en el juego:** Twitch, Kick y YouTube juntos.
+- **El launcher abre mejor:** pantalla de apertura, menos espera, una sola ventana, botón para ocultarlo junto al reloj y botón de volumen.
+- **Ahora es sixmoon 7:** el acceso directo cambia de nombre solo; partidas, ajustes y la carpeta de instalación se quedan. Los shaders se preparan de nuevo una vez.
+
+### De la 6.1
+
+- **NVIDIA, AMD e Intel, cada una con su versión:** el instalador y la actualización traen las tres, y el launcher abre sola la de tu tarjeta (la etiqueta junto al 7: NVIDIA verde, AMD roja, Intel azul), con botones para cambiar. Partidas, ajustes y logros son los mismos.
   - **NVIDIA:** DLSS, generación de cuadros hasta 6x, Reflex.
   - **AMD (en prueba):** Radeon RX 6000 o más nueva, FSR 4 / FSR 3.1 con generación de cuadros 2x, y arreglos para Radeon.
   - **Intel (en prueba):** Intel Arc, XeSS, generación de cuadros de XeSS hasta 4x, XeLL.
   - Las versiones AMD e Intel aún no se probaron en esas tarjetas: si tienes una, juega y usa **Enviar log**.
 - **Un tutorial en el launcher:** burbujas que muestran cada parte, con Siguiente, Volver y Saltar.
 
-### Qué hay de nuevo en 6.0
+### De la 6.0
 
 - **Minijuegos mientras se preparan los shaders:** seis juegos y un quiz de 71 preguntas en la ventana de preparación; el juego se abre solo al final. Idea de sixmoon: no conocemos otro port que lo tenga.
 - **Menos cierres por memoria:** la memoria del juego se usa poco a poco, y ya no se cierra con el archivo de paginación pequeño o desactivado. El launcher avisa con menos de 16 GB de RAM.
@@ -331,9 +361,9 @@ Misma partida, RTX 5090 + Ryzen 9 9950X3D, solo NVIDIA:
 
 ### Cómo instalar
 
-1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon6/releases/latest) y ábrelo.
-2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 6" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2, 3, 4 o 5? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
-3. Abre sixmoon 6, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
+1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon7/releases/latest) y ábrelo.
+2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 7" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2 a 6? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
+3. Abre sixmoon 7, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
 
 ### El launcher, página por página
 
