@@ -1,6 +1,8 @@
-# sixmoon 7
+# sixmoon 8
 
-![sixmoon 7](shots/en/home.png)
+![sixmoon 8](shots/en/home.png)
+
+**[⬇ Download for Windows](https://github.com/srmooon/sixmoon7/releases/latest/download/sixmoon-setup.exe)** · **[⬇ Download for Linux (AMD)](https://github.com/srmooon/sixmoon7/releases/latest/download/sixmoon-linux-amd.tar.gz)** · [sixmoon.org](https://sixmoon.org)
 
 **[English](#english)** · **[Português (Brasil)](#português-brasil)** · **[Español](#español)**
 
@@ -8,14 +10,23 @@
 
 ## English
 
-**sixmoon 7** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the seventh generation of [sixmoon](https://github.com/srmooon/sixmoon): a fast engine underneath, the cloud, a ranking and a mods store on top, and a launcher made from scratch.
+**sixmoon 8** is **srmoon**'s project that runs Xbox Series games on PC, from your own dump. It is the biggest update in sixmoon's history: its new engine, **Motor Sixmoon**, prepares on your PC a version of the game made for PC, with more fps, less memory and faster loading. The cloud, a ranking, a mods store, 62 minigames and the launcher are on top.
 
-- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon7/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon/releases and installs it.
-- **Code:** https://git.sixmoon.org/SrMoon/sixmoon
+- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon7/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.sixmoon.org/SrMoon/sixmoon8/releases and installs it.
 - **Site:** https://sixmoon.org (requirements, "Can my PC run it?" and the live ranking)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
-### What is new in 7.0
+### What is new in 8.0
+
+- **Motor Sixmoon, a new engine:** it prepares on your PC a version of the game made for PC, which draws each frame straight on your card. On our test PC, same scene and settings: 7.9 ran at 48 to 55 fps, 8.0 at 66 to 72; loading to the city went from 55 to 32 seconds. If it does not open on your PC, sixmoon opens with 7.9's engine by itself.
+- **Everything starts at the least memory and processor**, and the new **F1 > Performance** tab shows what the game uses live and lets you raise it, with a processor saver for weak processors.
+- **An honest Benchmark:** when you apply it, Light and the Performance tab go back to their defaults, as in the test, so the fps in the game is the fps it measured.
+- **12 new 3D minigames with their own music** (62 in all), a new loading screen with music and a progress bar, and dozens of crash fixes.
+- **AMD cards:** a new engine of its own on Windows, for RX 6000, 7000 and 9000.
+- **The internet once every 24 hours:** when you press PLAY, sixmoon checks a key with its server; without the internet it opens for up to 24 hours since it last connected.
+- The shaders are prepared again once, for the new engine. Saves, settings and keys stay.
+
+### From 7.0
 
 - **DLSS 5 (experimental):** NVIDIA's AI reworks the light and detail of the finished picture. Off by default; RTX cards, driver 616.56 or newer. NVIDIA supports it on RTX 50 only: on RTX 20 to 40 it runs with a file modified by the community. Tested on an RTX 5090 only.
 - **A sharper picture:** sharper ground, walls and clothes with DLSS, and a soft picture filter. Both can be turned off in F1.
@@ -66,16 +77,18 @@
 
 Same save, RTX 5090 + Ryzen 9 9950X3D, NVIDIA only:
 
-|  | sixmoon 1.3 | sixmoon 3 |
-|---|---|---|
-| 1440p, DLSS Quality, no frame generation | 34 fps | **~51–55 fps** |
-| game RAM | 27 GB | **~10 GB** |
+|  | sixmoon 1.3 | sixmoon 7.9 | sixmoon 8 |
+|---|---|---|---|
+| 1440p, DLSS Quality, no frame generation | 34 fps | 48–55 fps | **66–72 fps** |
+| game RAM | 27 GB | ~8.5 GB | ~9.5 GB |
+| video memory | | 7.7 GB | **7.0 GB** |
+| loading to the city | | 55 s | **32 s** |
 
 ### How to install
 
 1. Download `sixmoon-setup.exe` from [Releases](https://github.com/srmooon/sixmoon7/releases/latest) and open it.
-2. It downloads the newest sixmoon and installs it, with a "sixmoon 7" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 2 to 6? Its launcher updates itself; saves, shaders and settings stay.
-3. Open sixmoon 7, pick your copy of the game on **Home** and press **PLAY**.
+2. It downloads the newest sixmoon and installs it, with a "sixmoon 8" shortcut in the Start menu (and on the desktop if you want). Coming from sixmoon 7? From 7.9.1 its launcher offers **MOVE TO SIXMOON 8**; saves, settings and keys stay.
+3. Open sixmoon 8, pick your copy of the game on **Home** and press **PLAY**.
 
 ### The launcher, page by page
 
@@ -143,6 +156,7 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 - An NVIDIA GeForce RTX graphics card with 10 GB of video memory or more (RTX 3080 10 GB, RTX 3060 12 GB and up). With less, the launcher warns you, but the game still starts. AMD Radeon RX 6000 or newer and Intel Arc cards run their own builds.
 - Windows 10/11, 64-bit.
+- The internet once every 24 hours.
 - 16 GB of RAM at least, 32 GB recommended.
 - Your own dump of the game (not included).
 
@@ -152,14 +166,23 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ## Português (Brasil)
 
-O **sixmoon 7** é a camada de compatibilidade do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É a sétima geração do [sixmoon](https://github.com/srmooon/sixmoon): um motor rápido por baixo, a nuvem, um ranking e uma loja de mods por cima, e um launcher feito do zero.
+O **sixmoon 8** é o projeto do **srmoon** que roda jogos de Xbox Series no PC, a partir do seu próprio dump. É o maior update da história do sixmoon: o motor novo, o **Motor Sixmoon**, prepara no seu PC uma versão do jogo feita para PC, com mais fps, menos memória e carregamento mais rápido. Por cima, a nuvem, um ranking, uma loja de mods, 62 minijogos e o launcher.
 
-- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon7/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon/releases e instala.
-- **Código:** https://git.sixmoon.org/SrMoon/sixmoon
+- **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon7/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.sixmoon.org/SrMoon/sixmoon8/releases e instala.
 - **Site:** https://sixmoon.org (requisitos, "Meu PC roda?" e o ranking ao vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): mande bugs, peça ajuda, acompanhe as novidades e fale direto com o srmoon.
 
-### O que tem de novo na 7.0
+### O que tem de novo no 8.0
+
+- **Motor Sixmoon, um motor novo:** ele prepara no seu PC uma versão do jogo feita para PC, que desenha cada quadro direto na placa. No nosso PC de teste, mesma cena e mesmos gráficos: o 7.9 fazia 48 a 55 fps, o 8.0 faz 66 a 72; o carregamento até a cidade caiu de 55 para 32 segundos. Se ele não abrir no seu PC, o sixmoon abre sozinho com o motor do 7.9.
+- **Tudo começa no mínimo de memória e processador**, e a aba nova **F1 > Desempenho** mostra ao vivo o que o jogo usa e deixa aumentar, com economia de processador para processador fraco.
+- **Benchmark honesto:** ao aplicar, a Luz e a aba Desempenho voltam ao padrão, como no teste, para o fps no jogo ser o que ele mediu.
+- **12 minijogos novos em 3D com música** (62 no total), tela de carregamento nova com música e barra de progresso, e dezenas de consertos de travamentos.
+- **Placas AMD:** motor novo só para AMD no Windows, para RX 6000, 7000 e 9000.
+- **Internet uma vez a cada 24 horas:** ao apertar JOGAR, o sixmoon confere uma chave no servidor; sem internet, ele abre por até 24 horas desde a última vez que conectou.
+- Os shaders são preparados de novo uma vez, para o motor novo. Saves, ajustes e teclas ficam.
+
+### Da 7.0
 
 - **DLSS 5 (experimental):** a IA da NVIDIA refaz a luz e o detalhe da imagem pronta. Desligado por padrão; placas RTX, driver 616.56 ou mais novo. A NVIDIA só dá suporte na RTX 50: nas RTX 20 a 40 roda com um arquivo modificado pela comunidade. Testado só numa RTX 5090.
 - **Imagem mais nítida:** chão, paredes e roupas mais nítidos com DLSS, e um filtro de imagem suave. Os dois desligam no F1.
@@ -218,8 +241,8 @@ Mesmo save, RTX 5090 + Ryzen 9 9950X3D, só NVIDIA:
 ### Como instalar
 
 1. Baixe o `sixmoon-setup.exe` nas [versões](https://github.com/srmooon/sixmoon7/releases/latest) e abra.
-2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 7" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 2 a 6? O launcher dele se atualiza sozinho; saves, shaders e configurações ficam.
-3. Abra o sixmoon 7, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
+2. Ele baixa o sixmoon mais novo e instala, com o atalho "sixmoon 8" no menu Iniciar (e na área de trabalho, se você quiser). Vindo do sixmoon 7? A partir da 7.9.1 o launcher oferece **MIGRAR PARA O SIXMOON 8**; saves, ajustes e teclas ficam.
+3. Abra o sixmoon 8, escolha a sua cópia do jogo em **Início** e aperte **JOGAR**.
 
 ### O launcher, página por página
 
@@ -287,6 +310,7 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 - Uma placa de vídeo NVIDIA GeForce RTX com 10 GB de memória de vídeo ou mais (RTX 3080 10 GB, RTX 3060 12 GB pra cima). Com menos, o launcher avisa, mas o jogo abre. Placas AMD Radeon RX 6000 ou mais nova e Intel Arc rodam versões próprias.
 - Windows 10/11, 64 bits.
+- Internet uma vez a cada 24 horas.
 - 16 GB de RAM no mínimo, 32 GB recomendado.
 - O seu próprio dump do jogo (não vem junto).
 
@@ -296,14 +320,23 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ## Español
 
-**sixmoon 7** es la capa de compatibilidad de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la séptima generación de [sixmoon](https://github.com/srmooon/sixmoon): un motor rápido por debajo, la nube, un ranking y una tienda de mods por encima, y un launcher hecho desde cero.
+**sixmoon 8** es el proyecto de **srmoon** que ejecuta juegos de Xbox Series en PC, desde tu propio dump. Es la mayor actualización de la historia de sixmoon: el motor nuevo, el **Motor Sixmoon**, prepara en tu PC una versión del juego hecha para PC, con más fps, menos memoria y carga más rápida. Encima, la nube, un ranking, una tienda de mods, 62 minijuegos y el launcher.
 
-- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon7/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon/releases y lo instala.
-- **Código:** https://git.sixmoon.org/SrMoon/sixmoon
+- **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon7/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.sixmoon.org/SrMoon/sixmoon8/releases y lo instala.
 - **Sitio:** https://sixmoon.org (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): reporta errores, pide ayuda, sigue las novedades y habla directo con srmoon.
 
-### Qué hay de nuevo en 7.0
+### Qué hay de nuevo en 8.0
+
+- **Motor Sixmoon, un motor nuevo:** prepara en tu PC una versión del juego hecha para PC, que dibuja cada cuadro directo en la tarjeta. En nuestro PC de prueba, misma escena y mismos gráficos: 7.9 hacía 48 a 55 fps, 8.0 hace 66 a 72; la carga hasta la ciudad bajó de 55 a 32 segundos. Si no abre en tu PC, sixmoon abre solo con el motor de 7.9.
+- **Todo empieza en el mínimo de memoria y procesador**, y la pestaña nueva **F1 > Rendimiento** muestra en vivo lo que usa el juego y deja subirlo, con ahorro de procesador para procesadores débiles.
+- **Benchmark honesto:** al aplicarlo, la Luz y la pestaña Rendimiento vuelven a lo normal, como en la prueba, para que los fps del juego sean los medidos.
+- **12 minijuegos nuevos en 3D con música** (62 en total), una pantalla de carga nueva con música y barra de progreso, y decenas de arreglos de cierres.
+- **Tarjetas AMD:** un motor nuevo propio en Windows, para RX 6000, 7000 y 9000.
+- **Internet una vez cada 24 horas:** al pulsar JUGAR, sixmoon comprueba una clave en su servidor; sin internet abre hasta 24 horas desde la última vez que se conectó.
+- Los shaders se preparan de nuevo una vez, para el motor nuevo. Partidas, ajustes y teclas se quedan.
+
+### De 7.0
 
 - **DLSS 5 (experimental):** la IA de NVIDIA rehace la luz y el detalle de la imagen terminada. Desactivado por defecto; tarjetas RTX, driver 616.56 o más nuevo. NVIDIA solo lo admite en RTX 50: en RTX 20 a 40 corre con un archivo modificado por la comunidad. Probado solo en una RTX 5090.
 - **Imagen más nítida:** suelo, paredes y ropa más nítidos con DLSS, y un filtro de imagen suave. Los dos se apagan en F1.
@@ -362,8 +395,8 @@ Misma partida, RTX 5090 + Ryzen 9 9950X3D, solo NVIDIA:
 ### Cómo instalar
 
 1. Descarga `sixmoon-setup.exe` de las [versiones](https://github.com/srmooon/sixmoon7/releases/latest) y ábrelo.
-2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 7" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 2 a 6? Su launcher se actualiza solo; partidas, shaders y ajustes se quedan.
-3. Abre sixmoon 7, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
+2. Descarga el sixmoon más nuevo y lo instala, con el acceso directo "sixmoon 8" en el menú Inicio (y en el escritorio si quieres). ¿Vienes de sixmoon 7? Desde 7.9.1 su launcher ofrece **MIGRAR A SIXMOON 8**; partidas, ajustes y teclas se quedan.
+3. Abre sixmoon 8, elige tu copia del juego en **Inicio** y pulsa **JUGAR**.
 
 ### El launcher, página por página
 
@@ -431,6 +464,7 @@ Lo que tu PC necesita, lo que tiene este PC y las descargas que usa el juego.
 
 - Una tarjeta gráfica NVIDIA GeForce RTX con 10 GB de memoria de vídeo o más (RTX 3080 10 GB, RTX 3060 12 GB en adelante). Con menos, el launcher avisa, pero el juego abre. Las tarjetas AMD Radeon RX 6000 o más nuevas e Intel Arc usan versiones propias, aún en prueba.
 - Windows 10/11, 64 bits.
+- Internet una vez cada 24 horas.
 - 16 GB de RAM como mínimo, 32 GB recomendado.
 - Tu propio dump del juego (no incluido).
 
