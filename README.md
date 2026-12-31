@@ -154,7 +154,8 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ### Requirements
 
-- An NVIDIA GeForce RTX graphics card with 10 GB of video memory or more (RTX 3080 10 GB, RTX 3060 12 GB and up). With less, the launcher warns you, but the game still starts. AMD Radeon RX 6000 or newer and Intel Arc cards run their own builds.
+- A graphics card with 6 GB of video memory or more: NVIDIA GeForce RTX 2060 or newer, AMD Radeon RX 6600 or newer, or Intel Arc. With less, the launcher warns you, but the game still starts.
+- A processor with 6 cores (Ryzen 5 3600 / Core i5-10400). Weaker? Turn on the Processor saver in F1.
 - Windows 10/11, 64-bit.
 - The internet once every 24 hours.
 - 16 GB of RAM at least, 32 GB recommended.
@@ -233,10 +234,12 @@ O **sixmoon 8** é o projeto do **srmoon** que roda jogos de Xbox Series no PC, 
 
 Mesmo save, RTX 5090 + Ryzen 9 9950X3D, só NVIDIA:
 
-|  | sixmoon 1.3 | sixmoon 3 |
-|---|---|---|
-| 1440p, DLSS Qualidade, sem geração de quadros | 34 fps | **~51–55 fps** |
-| RAM do jogo | 27 GB | **~10 GB** |
+|  | sixmoon 1.3 | sixmoon 7.9 | sixmoon 8 |
+|---|---|---|---|
+| 1440p, DLSS Qualidade, sem geração de quadros | 34 fps | 48–55 fps | **66–72 fps** |
+| RAM do jogo | 27 GB | ~8,5 GB | ~9,5 GB |
+| memória da placa | | 7,7 GB | **7,0 GB** |
+| carregar até a cidade | | 55 s | **32 s** |
 
 ### Como instalar
 
@@ -308,7 +311,8 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ### Requisitos
 
-- Uma placa de vídeo NVIDIA GeForce RTX com 10 GB de memória de vídeo ou mais (RTX 3080 10 GB, RTX 3060 12 GB pra cima). Com menos, o launcher avisa, mas o jogo abre. Placas AMD Radeon RX 6000 ou mais nova e Intel Arc rodam versões próprias.
+- Uma placa de vídeo com 6 GB de memória de vídeo ou mais: NVIDIA GeForce RTX 2060 ou mais nova, AMD Radeon RX 6600 ou mais nova, ou Intel Arc. Com menos, o launcher avisa, mas o jogo abre.
+- Um processador de 6 núcleos (Ryzen 5 3600 / Core i5-10400). Mais fraco? Ligue a Economia de processador no F1.
 - Windows 10/11, 64 bits.
 - Internet uma vez a cada 24 horas.
 - 16 GB de RAM no mínimo, 32 GB recomendado.
@@ -387,10 +391,12 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 Misma partida, RTX 5090 + Ryzen 9 9950X3D, solo NVIDIA:
 
-|  | sixmoon 1.3 | sixmoon 3 |
-|---|---|---|
-| 1440p, DLSS Calidad, sin generación de fotogramas | 34 fps | **~51–55 fps** |
-| RAM del juego | 27 GB | **~10 GB** |
+|  | sixmoon 1.3 | sixmoon 7.9 | sixmoon 8 |
+|---|---|---|---|
+| 1440p, DLSS Calidad, sin generación de fotogramas | 34 fps | 48–55 fps | **66–72 fps** |
+| RAM del juego | 27 GB | ~8,5 GB | ~9,5 GB |
+| memoria de la tarjeta | | 7,7 GB | **7,0 GB** |
+| carga hasta la ciudad | | 55 s | **32 s** |
 
 ### Cómo instalar
 
@@ -462,7 +468,8 @@ Lo que tu PC necesita, lo que tiene este PC y las descargas que usa el juego.
 
 ### Requisitos
 
-- Una tarjeta gráfica NVIDIA GeForce RTX con 10 GB de memoria de vídeo o más (RTX 3080 10 GB, RTX 3060 12 GB en adelante). Con menos, el launcher avisa, pero el juego abre. Las tarjetas AMD Radeon RX 6000 o más nuevas e Intel Arc usan versiones propias, aún en prueba.
+- Una tarjeta gráfica con 6 GB de memoria de vídeo o más: NVIDIA GeForce RTX 2060 o más nueva, AMD Radeon RX 6600 o más nueva, o Intel Arc. Con menos, el launcher avisa, pero el juego abre.
+- Un procesador de 6 núcleos (Ryzen 5 3600 / Core i5-10400). ¿Más débil? Activa el Ahorro de procesador en F1.
 - Windows 10/11, 64 bits.
 - Internet una vez cada 24 horas.
 - 16 GB de RAM como mínimo, 32 GB recomendado.
